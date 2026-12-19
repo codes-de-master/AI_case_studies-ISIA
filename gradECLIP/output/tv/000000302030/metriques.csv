@@ -1,0 +1,3 @@
+﻿id,image_id,image_name,category,split,n_fixations,n_subjects,total_duration_ms,metrics_status,method,CC,KLD,NSS,SIM,NSS_duration,sAUC,IG_central_bits,Duration_top10,degenerate_map,zero_map,NSS_early,n_fixations_early,NSS_late,n_fixations_late
+tv__000000302030,302030,000000302030.jpg,tv,non_disponible,0,0,,annotations_humaines_indisponibles,Grad-CAM,,,,,,,,,,,,,,
+tv__000000302030,302030,000000302030.jpg,tv,non_disponible,0,0,,annotations_humaines_indisponibles,Grad-ECLIP,,,,,,,,,,,,,,
