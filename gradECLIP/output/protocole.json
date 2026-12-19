@@ -1,0 +1,281 @@
+{
+  "human_source": "/Users/theau/Documents/Polytech/MA2-telecom/AI Case studies/ISIA/export_jeu_de_test",
+  "prediction_source": "/Users/theau/Documents/Polytech/MA2-telecom/AI Case studies/ISIA/common-dataset_results-GradECLIP.zip",
+  "prediction_sha256": "48f19249077a0cde1e33f4db4db04f78c18aea2be918d0db23a399e1f8a0c1ce",
+  "n_pairs": 138,
+  "n_unique_photos": 137,
+  "n_missing": 42,
+  "n_fixations": 5194,
+  "native_hw": [
+    1050,
+    1680
+  ],
+  "prediction_saved_hw": [
+    320,
+    512
+  ],
+  "resize": "Pillow float32 bilinear, no min-max, projection source déjà hors padding",
+  "primary_gt": "heatmaps/*.npz importées telles quelles, somme des durées + gaussienne sigma=40 px",
+  "first_fixation": "incluse en principal ; analyse secondaire exclut ordre=0 par sujet et reconstruit les cartes",
+  "density_IG": "p=(S/sum(S)+1e-6/N)/(1+1e-6)",
+  "central_prior": "gaussienne fixe sigma_x=0.22W sigma_y=0.22H, aucun ajustement",
+  "kld": "sum(G*log(eps+G/(P+eps))), eps=float64.eps, normalisation somme=1 sans min-max",
+  "sauc": "AUC paire-à-paire, fixations de toutes les autres photos comme négatifs, répétitions conservées, même photo exclue même sous autre tâche",
+  "duration_top10": "part des durées dans 10% des pixels les plus saillants ; fraction des ex aequo pour garantir 10% de surface",
+  "human_reference": "leave-one-subject-out, densité durée des 9 autres sujets, grille secondaire 512x320, scores par sujet puis moyenne par paire ; référence descriptive, pas un plafond",
+  "statistics": "moyennes par paire ; bootstrap apparié 5000 réplications par ID photo ; IC95 exploratoires sans correction multiple",
+  "original_model_protocol": {
+    "split": "common-dataset",
+    "n_per_category": 10,
+    "n_with_annotations": 138,
+    "missing_annotations": "cartes produites ; métriques NaN avec statut explicite, exclues des moyennes",
+    "selection": "manifeste fermé common-dataset, 180 paires exactes ; split public individuel conservé",
+    "manifest": {
+      "bottle": [
+        1455,
+        9527,
+        26454,
+        36417,
+        37367,
+        41398,
+        86135,
+        140373,
+        276488,
+        404296
+      ],
+      "bowl": [
+        81964,
+        93641,
+        101014,
+        102978,
+        114142,
+        181734,
+        218996,
+        276127,
+        291019,
+        341933
+      ],
+      "car": [
+        8179,
+        12892,
+        30448,
+        41054,
+        42690,
+        127136,
+        198495,
+        201887,
+        212346,
+        299111
+      ],
+      "chair": [
+        164,
+        31382,
+        33650,
+        49573,
+        116220,
+        130456,
+        170442,
+        186734,
+        189774,
+        291981
+      ],
+      "clock": [
+        7753,
+        9509,
+        27873,
+        57945,
+        73139,
+        99568,
+        126090,
+        169468,
+        206192,
+        256590
+      ],
+      "cup": [
+        22446,
+        42416,
+        58619,
+        62313,
+        84815,
+        96973,
+        110048,
+        120777,
+        121602,
+        162285
+      ],
+      "fork": [
+        10856,
+        31382,
+        40130,
+        50306,
+        68881,
+        163771,
+        313015,
+        356068,
+        418824,
+        442929
+      ],
+      "keyboard": [
+        1503,
+        8583,
+        46002,
+        93634,
+        154423,
+        197980,
+        361527,
+        487825,
+        533949,
+        578751
+      ],
+      "knife": [
+        7944,
+        23840,
+        223090,
+        357229,
+        410345,
+        413300,
+        452585,
+        460446,
+        536039,
+        560748
+      ],
+      "laptop": [
+        1347,
+        4488,
+        4694,
+        73686,
+        105538,
+        184903,
+        248709,
+        256611,
+        328327,
+        335308
+      ],
+      "microwave": [
+        12326,
+        22636,
+        59383,
+        321427,
+        407349,
+        446005,
+        530001,
+        531552,
+        575307,
+        581177
+      ],
+      "mouse": [
+        9069,
+        12463,
+        17154,
+        163829,
+        253265,
+        264385,
+        346638,
+        474401,
+        487804,
+        517582
+      ],
+      "oven": [
+        3899,
+        44404,
+        157866,
+        178382,
+        241623,
+        365766,
+        388214,
+        510707,
+        541345,
+        564759
+      ],
+      "potted plant": [
+        9843,
+        27974,
+        88759,
+        93875,
+        116588,
+        132081,
+        153832,
+        214856,
+        253630,
+        271930
+      ],
+      "sink": [
+        2024,
+        2388,
+        69293,
+        96647,
+        124607,
+        158344,
+        200068,
+        271120,
+        293390,
+        300470
+      ],
+      "stop sign": [
+        23542,
+        29426,
+        75898,
+        141501,
+        189427,
+        234956,
+        311564,
+        381426,
+        393422,
+        553678
+      ],
+      "toilet": [
+        10800,
+        50735,
+        101632,
+        140821,
+        232648,
+        307483,
+        401556,
+        407911,
+        464602,
+        464859
+      ],
+      "tv": [
+        6725,
+        30947,
+        62376,
+        141278,
+        190957,
+        224056,
+        245451,
+        264018,
+        302030,
+        322407
+      ]
+    },
+    "source_wh": [
+      1680,
+      1050
+    ],
+    "eval_hw": [
+      320,
+      512
+    ],
+    "sigma_native_px": 40.0,
+    "ignore_first": false,
+    "prompt": "catégorie officielle brute",
+    "model": "ViT-B/16",
+    "seed": 0,
+    "inference": "dernier bloc, attention reconstruite à une tête, même score pour les deux méthodes",
+    "CC_KLD_ground_truth": "somme des durées T, tous les scanpaths de la paire, puis gaussienne",
+    "NSS": "moyenne aux fixations répétées, sans pondération de durée",
+    "NSS_duration": "moyenne aux fixations pondérée par T, complément non standard",
+    "KLD": "formule EXPERIMENTS, KL(G||P), eps=float64.eps ; carte nulle -> NaN",
+    "aggregation": "moyenne par paire image-catégorie ; pas par participant",
+    "json_sha256": {
+      "/content/coco_search18_fixations_TP_train_split1.json": "f721f21ee42c8de69f0bed1fc7c2f527e46b3b7e481499fae7aa3c9a20dbe3b1",
+      "/content/coco_search18_fixations_TP_validation_split1.json": "b99bdf26a27e19e6bcfdf38eebc652e64c000b0b2bccfd1d4b226faec9d41cf0"
+    },
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6"
+  },
+  "versions": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}
